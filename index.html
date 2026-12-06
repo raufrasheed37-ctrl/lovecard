@@ -148,12 +148,12 @@
   <div class="glass-bg"></div>
   <div class="glass-overlay"></div>
 
-  <div class="names">💞 Sneaky ❤️ Bernice 💞</div>
-  <h1>Will you be my girlfriend?</h1>
+  <div class="names">💞 Sneaky ❤️ his Mummy 💞</div>
+  <h1>Sneaky mom is the only woman he had???</h1>
 
   <div class="buttons">
     <button class="yes" onclick="sayYes()">Yes 😍</button>
-    <button class="no" id="noBtn">No 😅</button>
+    <button class="no" id="noBtn">No 🤕</button>
   </div>
 
   <!-- 🎵 Your Background Music -->
@@ -182,12 +182,12 @@
       fetch(formURL, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ message: "Feyishara said YES 💖" }),
+        body: JSON.stringify({ message: "User say YES 💖" }),
       }).catch((err) =>
         console.error("Error sending notification:", err)
       );
 
-      /* 📱 WhatsApp notification */
+      /* 📱 WhatsApp notification 
       const phoneNumber = "2348140814976";
       const message = encodeURIComponent(
         "Hi Rasheed 💖 I just said YES 🥰"
@@ -196,11 +196,11 @@
       window.open(
         `https://wa.me/${phoneNumber}?text=${message}`,
         "_blank"
-      );
+      ); */
 
       document.body.innerHTML = `
         <h1 style="color:white; text-align:center; font-size:3rem; margin-top:20%;">
-          Yay!!! 🥰<br>Bernice said YES! 💖
+          Yay!!! 🥰<br>You're right!!! 💖
         </h1>
       `;
     }
